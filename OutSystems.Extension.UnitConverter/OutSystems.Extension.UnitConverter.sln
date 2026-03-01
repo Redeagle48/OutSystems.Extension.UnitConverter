@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OutSystems.Extension.UnitConverter", "OutSystems.Extension.UnitConverter.csproj", "{58941C30-F500-4F87-8767-9E9B0D59708E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OutSystems.Extension.UnitConverter.UnitTests", "..\OutSystems.Extension.UnitConverter.UnitTests\OutSystems.Extension.UnitConverter.UnitTests.csproj", "{EFB6E8BF-14DC-4D5D-B5B6-C3C5336D2401}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{58941C30-F500-4F87-8767-9E9B0D59708E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58941C30-F500-4F87-8767-9E9B0D59708E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58941C30-F500-4F87-8767-9E9B0D59708E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58941C30-F500-4F87-8767-9E9B0D59708E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EFB6E8BF-14DC-4D5D-B5B6-C3C5336D2401}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFB6E8BF-14DC-4D5D-B5B6-C3C5336D2401}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFB6E8BF-14DC-4D5D-B5B6-C3C5336D2401}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFB6E8BF-14DC-4D5D-B5B6-C3C5336D2401}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
